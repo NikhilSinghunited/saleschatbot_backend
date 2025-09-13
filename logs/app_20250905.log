@@ -1,0 +1,29 @@
+2025-09-05 12:20:05,046 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 12:20:22,639 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: 'cryptography' package is required for sha256_password or caching_sha2_password auth methods
+2025-09-05 12:22:03,925 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-05 12:23:08,811 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 12:23:14,723 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (1045, "Access denied for user 'nikhil.singh'@'localhost' (using password: YES)")
+2025-09-05 12:23:15,848 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (1045, "Access denied for user 'nikhil.singh'@'localhost' (using password: YES)")
+2025-09-05 12:27:35,957 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-05 12:27:40,507 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 12:27:50,143 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (1045, "Access denied for user 'nikhil.singh'@'localhost' (using password: YES)")
+2025-09-05 12:39:32,894 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-05 12:41:44,819 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 12:41:57,272 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (1045, "Access denied for user 'nikhil.singh'@'localhost' (using password: YES)")
+2025-09-05 12:50:17,998 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-05 12:51:07,553 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 12:51:20,626 - northwind_app.api - INFO - main.py:66 - Health check successful - database connected
+2025-09-05 13:59:00,118 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 13:59:18,014 - northwind_app.api - INFO - main.py:76 - Train forecast endpoint called
+2025-09-05 13:59:18,015 - northwind_app.forecast - INFO - forecast_utils.py:55 - Starting forecast model training
+2025-09-05 13:59:18,015 - northwind_app.forecast - INFO - forecast_utils.py:19 - Fetching sales data for forecasting
+2025-09-05 13:59:19,371 - northwind_app.forecast - INFO - forecast_utils.py:40 - Sales data loaded: 731 rows, from 2023-08-28 00:00:00 to 2025-08-27 00:00:00
+2025-09-05 13:59:22,658 - northwind_app.api - INFO - main.py:100 - Forecast model trained successfully
+2025-09-05 14:04:25,749 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-05 14:04:43,172 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 14:05:22,595 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-05 14:05:25,966 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 14:09:14,474 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: sales of product by country using pie chart
+2025-09-05 14:09:15,383 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-05 14:09:16,416 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 9 rows
+2025-09-05 14:09:16,417 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical

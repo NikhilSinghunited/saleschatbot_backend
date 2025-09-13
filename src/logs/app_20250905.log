@@ -1,0 +1,31 @@
+2025-09-05 09:31:54,745 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 09:34:20,832 - northwind_app.api - INFO - main.py:66 - Health check successful - database connected
+2025-09-05 10:03:55,005 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-05 10:04:06,174 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: show sale data quarterly
+2025-09-05 10:04:07,844 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-05 10:04:09,988 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 9 rows
+2025-09-05 10:04:09,990 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
+2025-09-05 10:04:35,150 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: show sale of chai next year
+2025-09-05 10:04:35,779 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-05 10:04:35,779 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-05 10:04:37,213 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-05 10:04:37,213 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-05 10:04:50,546 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: show sale of chai next year by pie chart
+2025-09-05 10:04:51,288 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-05 10:04:51,288 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-05 10:04:52,624 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-05 10:04:52,624 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-05 10:05:24,220 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: sale of chai ext year by pie chart
+2025-09-05 10:05:25,352 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-05 10:05:25,353 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-05 10:05:26,674 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-05 10:05:26,674 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-05 10:06:30,555 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: show sale of chai will next year pie chart
+2025-09-05 10:06:32,162 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-05 10:06:32,162 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-05 10:06:33,420 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-05 10:06:33,433 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-05 10:08:24,454 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: show sale of chai by product using piechart
+2025-09-05 10:08:25,395 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-05 10:08:27,904 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 1 rows
+2025-09-05 10:08:27,907 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical

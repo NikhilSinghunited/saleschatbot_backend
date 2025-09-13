@@ -1,0 +1,76 @@
+2025-09-04 07:50:05,633 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 07:51:00,064 - northwind_app.api - INFO - main.py:66 - Health check successful - database connected
+2025-09-04 07:52:24,224 - northwind_app.api - INFO - main.py:76 - Train forecast endpoint called
+2025-09-04 07:52:24,224 - northwind_app.forecast - INFO - forecast_utils.py:55 - Starting forecast model training
+2025-09-04 07:52:24,224 - northwind_app.forecast - INFO - forecast_utils.py:19 - Fetching sales data for forecasting
+2025-09-04 07:52:25,320 - northwind_app.forecast - INFO - forecast_utils.py:40 - Sales data loaded: 731 rows, from 2023-08-28 00:00:00 to 2025-08-27 00:00:00
+2025-09-04 07:52:28,403 - northwind_app.api - INFO - main.py:100 - Forecast model trained successfully
+2025-09-04 07:57:04,047 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what was sale of chai year wise
+2025-09-04 07:57:04,843 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-04 07:57:05,907 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 3 rows
+2025-09-04 07:57:05,907 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
+2025-09-04 08:00:28,492 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what sale of chai by year wise
+2025-09-04 08:00:30,271 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-04 08:00:31,732 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 3 rows
+2025-09-04 08:00:31,732 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
+2025-09-04 08:00:49,056 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what sale of chai by year wise by piechart
+2025-09-04 08:00:49,403 - northwind_app.api - INFO - main.py:157 - Question intent: Unknown, SQL generated: False
+2025-09-04 08:00:49,403 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Unknown
+2025-09-04 08:01:20,090 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what was sale of chai by year wise show piechart
+2025-09-04 08:01:20,596 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-04 08:01:21,320 - northwind_app.api - ERROR - main.py:169 - SQL execution error: Database error: (1054, "Unknown column 'order_date' in 'field list'")
+2025-09-04 08:01:21,320 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
+2025-09-04 08:02:49,158 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what will sale of chai for next year show piechart
+2025-09-04 08:02:49,739 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-04 08:02:49,739 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-04 08:02:51,142 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-04 08:02:51,142 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-04 08:03:53,103 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: sales of product by country using pie chart
+2025-09-04 08:03:54,238 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-04 08:03:55,523 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 9 rows
+2025-09-04 08:03:55,523 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
+2025-09-04 09:44:02,586 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what will sale of chai in next year
+2025-09-04 09:44:03,954 - northwind_app.llm - ERROR - llm_utils.py:62 - LLM API error: Connection error.
+2025-09-04 09:44:03,955 - northwind_app.api - ERROR - main.py:143 - NLQ processing failed: NLQ processing error: LLM API error: Connection error.
+2025-09-04 09:44:37,642 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what is the sales of last month by region
+2025-09-04 09:44:38,912 - northwind_app.llm - ERROR - llm_utils.py:62 - LLM API error: Connection error.
+2025-09-04 09:44:38,912 - northwind_app.api - ERROR - main.py:143 - NLQ processing failed: NLQ processing error: LLM API error: Connection error.
+2025-09-04 09:46:09,759 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (2003, "Can't connect to MySQL server on 'mysql-959957b-kishan-3bfe.i.aivencloud.com'")
+2025-09-04 09:46:11,162 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (2003, "Can't connect to MySQL server on 'mysql-959957b-kishan-3bfe.i.aivencloud.com'")
+2025-09-04 09:46:19,316 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-04 09:46:31,296 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 09:46:54,456 - northwind_app.api - ERROR - main.py:69 - Health check failed: Failed to connect to database: (2003, "Can't connect to MySQL server on 'mysql-959957b-kishan-3bfe.i.aivencloud.com'")
+2025-09-04 09:50:37,236 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 09:50:57,706 - northwind_app.api - INFO - main.py:66 - Health check successful - database connected
+2025-09-04 09:51:44,074 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: sales of product by country using piechart
+2025-09-04 09:51:46,069 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-04 09:51:47,222 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 9 rows
+2025-09-04 09:51:47,236 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
+2025-09-04 17:16:47,489 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 17:17:27,203 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what sales of chai next month
+2025-09-04 17:17:28,572 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-04 17:17:28,572 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-04 17:17:30,004 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-04 17:17:30,006 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-04 17:29:55,455 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-04 17:30:00,823 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 22:38:39,080 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 22:39:32,405 - northwind_app.api - INFO - main.py:66 - Health check successful - database connected
+2025-09-04 22:40:35,026 - northwind_app.api - INFO - main.py:76 - Train forecast endpoint called
+2025-09-04 22:40:35,028 - northwind_app.forecast - INFO - forecast_utils.py:55 - Starting forecast model training
+2025-09-04 22:40:35,030 - northwind_app.forecast - INFO - forecast_utils.py:19 - Fetching sales data for forecasting
+2025-09-04 22:40:36,291 - northwind_app.forecast - INFO - forecast_utils.py:40 - Sales data loaded: 731 rows, from 2023-08-28 00:00:00 to 2025-08-27 00:00:00
+2025-09-04 22:40:40,566 - northwind_app.api - INFO - main.py:100 - Forecast model trained successfully
+2025-09-04 23:01:55,269 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-04 23:02:03,039 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 23:02:09,197 - northwind_app - INFO - main.py:55 - Northwind API application shutting down
+2025-09-04 23:02:15,659 - northwind_app - INFO - main.py:51 - Northwind API application starting up
+2025-09-04 23:08:20,499 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what sales of product projection by piechart
+2025-09-04 23:08:21,906 - northwind_app.api - INFO - main.py:157 - Question intent: Forecasting, SQL generated: False
+2025-09-04 23:08:21,906 - northwind_app.api - INFO - main.py:175 - Generating forecast for question
+2025-09-04 23:08:23,311 - northwind_app.api - INFO - main.py:179 - Forecast generated successfully: 30 periods
+2025-09-04 23:08:23,311 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Forecasting
+2025-09-04 23:09:21,656 - northwind_app.api - INFO - main.py:137 - Ask endpoint called with question: what sale of chai quarterley
+2025-09-04 23:09:23,301 - northwind_app.api - INFO - main.py:157 - Question intent: Historical, SQL generated: True
+2025-09-04 23:09:23,301 - northwind_app.api - INFO - main.py:167 - SQL query executed successfully, returned 0 rows
+2025-09-04 23:09:23,301 - northwind_app.api - INFO - main.py:188 - Question processing completed: intent=Historical
